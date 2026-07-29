@@ -9,6 +9,7 @@ function open_dev(){
 }
 
 alias dithermark="sites dithermark"
+alias tmux_dithermark="tmux_2 dithermark"
 alias wgu="doc WGU && open_dev"
 
 alias minitaur_config="cd ~/Documents/Programming/Bash/minitaur-config && cat makefile"
