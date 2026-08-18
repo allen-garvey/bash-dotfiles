@@ -1,8 +1,5 @@
 #Aliases for Ubuntu
 
-#flatpak
-# alias gimp-flatpak="flatpak run org.gimp.GIMP"
-
 #built ins declared before shared
 alias grepc="grep -nrP --color=auto"
 
@@ -29,8 +26,6 @@ function set_ps1(){
 	local last_part='\[\033[00m\]\$ '
 	export PS1="$first_part$git_branch$VIRTUAL_ENV_PROMPT$last_part"
 }
-
-# export PS1="${debian_chroot:+($debian_chroot)}\[\033[01;32m\]\u@\h\[\033[00m\]:\[\033[01;34m\]\w \[\033[00m\]($(git branch 2>/dev/null | grep '^*' | colrm 1 2))\[\033[00m\]\$ "
 
 #alias for bash settings
 alias settings="subl ~/.bashrc \"${DOTFILES_DIR}\""
