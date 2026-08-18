@@ -26,7 +26,7 @@ function set_ps1(){
 	fi
 
   local last_part='\[\033[00m\]\$ '
-  export PS1="$first_part$git_branch$last_part"
+  export PS1="$first_part$git_branch$VIRTUAL_ENV_PROMPT$last_part"
 }
 
 # brew install coreutils
