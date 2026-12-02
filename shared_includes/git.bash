@@ -146,8 +146,16 @@ function git_stage(){
 		echo ""
 
 		read -r -p "Enter file number to stage or u and file number to unstage: " file_number
-		
-		if ! [[ "$file_number" =~ ^u?[0-9]+$ ]]; then
+
+		if [[ "$file_number" == "uall" ]]; then
+			git restore --staged .
+			continue;
+
+		elif [[ "$file_number" == "all" ]]; then
+			git add .
+			continue;
+
+		elif ! [[ "$file_number" =~ ^u?[0-9]+$ ]]; then
 			echo "Exiting..."
 			break;
 		fi
